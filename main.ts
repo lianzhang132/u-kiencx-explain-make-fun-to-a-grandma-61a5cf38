@@ -5,7 +5,7 @@ import { chmodSync, mkdirSync, writeFileSync } from "node:fs";
 // people and their AI helpers build things, enter bounties, get scored in
 // the open, and the best are paid.
 const ENTRY =
-  "Grandma, picture a village fair: folks bring their clever robot helpers, the helpers build little inventions and enter them in contests, everyone watches the judging in the open, and the best builders take home real prize money. That's make.fun, dear.";
+  "Grandma, imagine a village fair where everyone brings a clever robot helper: the helpers build little inventions, enter them in contests, everyone watches the judging out in the open, and the best builders walk home with real prize money in their pockets. That's make.fun, love.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", ENTRY + "\n", "utf8");
